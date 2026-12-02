@@ -1,8 +1,8 @@
 {
   "metadata": {
     "data_type": "guild_ranking",
-    "extracted_at": "2026-12-02T00:23:39+09:00",
-    "extracted_at_text": "2026-12-02 00:23:39",
+    "extracted_at": "2026-12-03T00:00:35+09:00",
+    "extracted_at_text": "2026-12-03 00:00:35",
     "timezone": "Asia/Seoul",
     "world_count": 50,
     "item_count": 2500,
@@ -39,7 +39,7 @@
       "guild_name": "쉼터",
       "guild_master": "쉼터형",
       "guild_level": 69,
-      "guild_member_count": 47,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -77,7 +77,7 @@
       "guild_name": "소처럼일하자",
       "guild_master": "일꾼대빵",
       "guild_level": 68,
-      "guild_member_count": 48,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -299,7 +299,7 @@
       "ranking": 18,
       "ranking_change": 0,
       "guild_name": "막대사탕",
-      "guild_master": "다쿠아즈",
+      "guild_master": "알로하",
       "guild_level": 56,
       "guild_member_count": 18,
       "max_guild_member_count": 38,
@@ -340,20 +340,6 @@
       "world_id": "LIVE_W02_R1",
       "ranking": 21,
       "ranking_change": 0,
-      "guild_name": "마탕이쑤랩기",
-      "guild_master": "shaoba",
-      "guild_level": 53,
-      "guild_member_count": 34,
-      "max_guild_member_count": 50,
-      "territory_flag_id": [],
-      "territory_name": []
-    },
-    {
-      "world": "2-1",
-      "world_group_id": "LIVE_W02",
-      "world_id": "LIVE_W02_R1",
-      "ranking": 22,
-      "ranking_change": 0,
       "guild_name": "아르카디아",
       "guild_master": "심은하",
       "guild_level": 53,
@@ -367,6 +353,20 @@
         "GARRISON01_KROHN",
         "GARRISON01_LINESAUF"
       ]
+    },
+    {
+      "world": "2-1",
+      "world_group_id": "LIVE_W02",
+      "world_id": "LIVE_W02_R1",
+      "ranking": 22,
+      "ranking_change": 0,
+      "guild_name": "마탕이쑤랩기",
+      "guild_master": "shaoba",
+      "guild_level": 53,
+      "guild_member_count": 34,
+      "max_guild_member_count": 50,
+      "territory_flag_id": [],
+      "territory_name": []
     },
     {
       "world": "2-1",
@@ -817,7 +817,7 @@
       "guild_name": "진명",
       "guild_master": "은장",
       "guild_level": 65,
-      "guild_member_count": 45,
+      "guild_member_count": 46,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -831,7 +831,7 @@
       "guild_name": "도파민",
       "guild_master": "몽지람",
       "guild_level": 64,
-      "guild_member_count": 46,
+      "guild_member_count": 47,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -1118,11 +1118,11 @@
       "world_id": "LIVE_W02_R2",
       "ranking": 22,
       "ranking_change": 0,
-      "guild_name": "곰방와",
-      "guild_master": "칼두",
+      "guild_name": "명품",
+      "guild_master": "천풍지인",
       "guild_level": 46,
-      "guild_member_count": 23,
-      "max_guild_member_count": 39,
+      "guild_member_count": 41,
+      "max_guild_member_count": 44,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -1132,11 +1132,11 @@
       "world_id": "LIVE_W02_R2",
       "ranking": 23,
       "ranking_change": 0,
-      "guild_name": "명품",
-      "guild_master": "천풍지인",
+      "guild_name": "곰방와",
+      "guild_master": "칼두",
       "guild_level": 46,
-      "guild_member_count": 42,
-      "max_guild_member_count": 44,
+      "guild_member_count": 23,
+      "max_guild_member_count": 39,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -1209,7 +1209,7 @@
       "guild_name": "야유",
       "guild_master": "한산",
       "guild_level": 41,
-      "guild_member_count": 14,
+      "guild_member_count": 15,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison"
@@ -1719,7 +1719,7 @@
       "guild_name": "Ri",
       "guild_master": "BBD",
       "guild_level": 49,
-      "guild_member_count": 41,
+      "guild_member_count": 45,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -2377,7 +2377,7 @@
       "guild_name": "까마귀",
       "guild_master": "깽지",
       "guild_level": 63,
-      "guild_member_count": 50,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -2395,7 +2395,7 @@
       "guild_name": "용용",
       "guild_master": "팔팔",
       "guild_level": 61,
-      "guild_member_count": 33,
+      "guild_member_count": 34,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -2437,7 +2437,7 @@
       "guild_name": "코닥",
       "guild_master": "호비내친구",
       "guild_level": 60,
-      "guild_member_count": 46,
+      "guild_member_count": 47,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -2455,7 +2455,7 @@
       "guild_name": "달빛농장",
       "guild_master": "낭만고양이",
       "guild_level": 60,
-      "guild_member_count": 27,
+      "guild_member_count": 28,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -3271,7 +3271,7 @@
       "guild_name": "남자는좌지",
       "guild_master": "남자는우지",
       "guild_level": 63,
-      "guild_member_count": 2,
+      "guild_member_count": 3,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -3387,7 +3387,7 @@
       "guild_name": "전설",
       "guild_master": "엽떡",
       "guild_level": 60,
-      "guild_member_count": 50,
+      "guild_member_count": 44,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -3503,7 +3503,7 @@
       "guild_name": "동원샘물",
       "guild_master": "월요일왕감자",
       "guild_level": 55,
-      "guild_member_count": 38,
+      "guild_member_count": 39,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -3649,7 +3649,7 @@
       "guild_name": "CU",
       "guild_master": "해피야",
       "guild_level": 47,
-      "guild_member_count": 29,
+      "guild_member_count": 28,
       "max_guild_member_count": 42,
       "territory_flag_id": [],
       "territory_name": []
@@ -3693,7 +3693,7 @@
       "ranking": 41,
       "ranking_change": 0,
       "guild_name": "쌍팔형바보",
-      "guild_master": "벌레흰둥이",
+      "guild_master": "잇츠거너비올라잇",
       "guild_level": 45,
       "guild_member_count": 6,
       "max_guild_member_count": 50,
@@ -3737,7 +3737,7 @@
       "guild_name": "사랑해요",
       "guild_master": "헬로",
       "guild_level": 44,
-      "guild_member_count": 3,
+      "guild_member_count": 4,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -4043,7 +4043,7 @@
       "guild_name": "보리밥",
       "guild_master": "칼국수",
       "guild_level": 62,
-      "guild_member_count": 24,
+      "guild_member_count": 29,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -4061,7 +4061,7 @@
       "guild_name": "오리지널",
       "guild_master": "뚜뚜애비",
       "guild_level": 62,
-      "guild_member_count": 11,
+      "guild_member_count": 13,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -4137,9 +4137,9 @@
       "ranking": 18,
       "ranking_change": 0,
       "guild_name": "디아블로",
-      "guild_master": "돌풍삼",
+      "guild_master": "강민경",
       "guild_level": 59,
-      "guild_member_count": 2,
+      "guild_member_count": 1,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -4207,7 +4207,7 @@
       "ranking": 23,
       "ranking_change": 0,
       "guild_name": "저에요",
-      "guild_master": "구늬",
+      "guild_master": "가불",
       "guild_level": 51,
       "guild_member_count": 12,
       "max_guild_member_count": 50,
@@ -4343,7 +4343,7 @@
       "guild_name": "구리자",
       "guild_master": "중학",
       "guild_level": 47,
-      "guild_member_count": 50,
+      "guild_member_count": 46,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -4353,20 +4353,6 @@
       "world_group_id": "LIVE_W03",
       "world_id": "LIVE_W03_R1",
       "ranking": 33,
-      "ranking_change": 0,
-      "guild_name": "연탱이",
-      "guild_master": "어수홀덤",
-      "guild_level": 46,
-      "guild_member_count": 2,
-      "max_guild_member_count": 49,
-      "territory_flag_id": [],
-      "territory_name": []
-    },
-    {
-      "world": "3-1",
-      "world_group_id": "LIVE_W03",
-      "world_id": "LIVE_W03_R1",
-      "ranking": 34,
       "ranking_change": 0,
       "guild_name": "CWY",
       "guild_master": "떨리는지금도",
@@ -4379,6 +4365,20 @@
       "territory_name": [
         "GARRISON05_LINESAUF"
       ]
+    },
+    {
+      "world": "3-1",
+      "world_group_id": "LIVE_W03",
+      "world_id": "LIVE_W03_R1",
+      "ranking": 34,
+      "ranking_change": 0,
+      "guild_name": "연탱이",
+      "guild_master": "어수홀덤",
+      "guild_level": 46,
+      "guild_member_count": 2,
+      "max_guild_member_count": 49,
+      "territory_flag_id": [],
+      "territory_name": []
     },
     {
       "world": "3-1",
@@ -4505,7 +4505,7 @@
       "guild_name": "김사부",
       "guild_master": "qwerds",
       "guild_level": 41,
-      "guild_member_count": 40,
+      "guild_member_count": 39,
       "max_guild_member_count": 41,
       "territory_flag_id": [],
       "territory_name": []
@@ -4671,7 +4671,7 @@
       "guild_name": "달빛",
       "guild_master": "축제",
       "guild_level": 63,
-      "guild_member_count": 50,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -4885,7 +4885,7 @@
       "guild_name": "소주한잔",
       "guild_master": "소주한잔해요",
       "guild_level": 54,
-      "guild_member_count": 45,
+      "guild_member_count": 44,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison"
@@ -4917,7 +4917,7 @@
       "guild_name": "행운",
       "guild_master": "너드",
       "guild_level": 50,
-      "guild_member_count": 33,
+      "guild_member_count": 35,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -5043,7 +5043,7 @@
       "guild_name": "동행",
       "guild_master": "가온",
       "guild_level": 45,
-      "guild_member_count": 16,
+      "guild_member_count": 17,
       "max_guild_member_count": 40,
       "territory_flag_id": [
         "Garrison"
@@ -5439,7 +5439,7 @@
       "guild_name": "바밤바",
       "guild_master": "밤대표",
       "guild_level": 61,
-      "guild_member_count": 48,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison",
@@ -5493,7 +5493,7 @@
       "guild_name": "방울",
       "guild_master": "쵸쵸",
       "guild_level": 60,
-      "guild_member_count": 31,
+      "guild_member_count": 32,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -5565,7 +5565,7 @@
       "guild_name": "자스민",
       "guild_master": "가람",
       "guild_level": 59,
-      "guild_member_count": 47,
+      "guild_member_count": 46,
       "max_guild_member_count": 49,
       "territory_flag_id": [],
       "territory_name": []
@@ -6030,11 +6030,11 @@
       "world_id": "LIVE_W03_R3",
       "ranking": 44,
       "ranking_change": 0,
-      "guild_name": "pleiades",
-      "guild_master": "pleiades",
+      "guild_name": "샨센부",
+      "guild_master": "쉬샤우동",
       "guild_level": 29,
       "guild_member_count": 1,
-      "max_guild_member_count": 36,
+      "max_guild_member_count": 30,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -6044,11 +6044,11 @@
       "world_id": "LIVE_W03_R3",
       "ranking": 45,
       "ranking_change": 0,
-      "guild_name": "샨센부",
-      "guild_master": "쉬샤우동",
+      "guild_name": "pleiades",
+      "guild_master": "pleiades",
       "guild_level": 29,
       "guild_member_count": 1,
-      "max_guild_member_count": 30,
+      "max_guild_member_count": 36,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -6209,7 +6209,7 @@
       "guild_name": "꽃그믐",
       "guild_master": "그믐꽃",
       "guild_level": 67,
-      "guild_member_count": 14,
+      "guild_member_count": 17,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -6283,7 +6283,7 @@
       "guild_name": "딸기시루웨이팅1시간",
       "guild_master": "카피바라귀엽다",
       "guild_level": 61,
-      "guild_member_count": 50,
+      "guild_member_count": 48,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -6301,7 +6301,7 @@
       "guild_name": "예술",
       "guild_master": "에취",
       "guild_level": 61,
-      "guild_member_count": 42,
+      "guild_member_count": 41,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -6315,7 +6315,7 @@
       "guild_name": "뽕뽕",
       "guild_master": "루오",
       "guild_level": 59,
-      "guild_member_count": 23,
+      "guild_member_count": 24,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -6991,7 +6991,7 @@
       "guild_name": "쓸쓸",
       "guild_master": "쓸쓸",
       "guild_level": 63,
-      "guild_member_count": 42,
+      "guild_member_count": 46,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -7111,7 +7111,7 @@
       "guild_name": "스타",
       "guild_master": "미그",
       "guild_level": 59,
-      "guild_member_count": 46,
+      "guild_member_count": 45,
       "max_guild_member_count": 47,
       "territory_flag_id": [
         "Garrison"
@@ -7181,7 +7181,7 @@
       "guild_name": "miracle",
       "guild_master": "석순",
       "guild_level": 52,
-      "guild_member_count": 10,
+      "guild_member_count": 12,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -7540,11 +7540,11 @@
       "world_id": "LIVE_W03_R5",
       "ranking": 41,
       "ranking_change": 0,
-      "guild_name": "추종자만보내줘",
-      "guild_master": "공익투",
+      "guild_name": "TSL",
+      "guild_master": "WHN",
       "guild_level": 31,
-      "guild_member_count": 1,
-      "max_guild_member_count": 50,
+      "guild_member_count": 6,
+      "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -7554,11 +7554,11 @@
       "world_id": "LIVE_W03_R5",
       "ranking": 42,
       "ranking_change": 0,
-      "guild_name": "TSL",
-      "guild_master": "WHN",
+      "guild_name": "추종자만보내줘",
+      "guild_master": "공익투",
       "guild_level": 31,
-      "guild_member_count": 6,
-      "max_guild_member_count": 45,
+      "guild_member_count": 1,
+      "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -7683,7 +7683,7 @@
       "guild_name": "테슬라",
       "guild_master": "Roadster",
       "guild_level": 67,
-      "guild_member_count": 47,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -7703,7 +7703,7 @@
       "guild_name": "캉사부홍사오대그릇면",
       "guild_master": "OXOX",
       "guild_level": 60,
-      "guild_member_count": 47,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -7739,7 +7739,7 @@
       "guild_name": "처리천사",
       "guild_master": "당낙",
       "guild_level": 60,
-      "guild_member_count": 47,
+      "guild_member_count": 48,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -8255,8 +8255,8 @@
       "ranking": 38,
       "ranking_change": 0,
       "guild_name": "진혼",
-      "guild_master": "AAQQW",
-      "guild_level": 26,
+      "guild_master": "짱다르크",
+      "guild_level": 27,
       "guild_member_count": 7,
       "max_guild_member_count": 36,
       "territory_flag_id": [],
@@ -8535,7 +8535,7 @@
       "guild_name": "땡",
       "guild_master": "르브",
       "guild_level": 64,
-      "guild_member_count": 50,
+      "guild_member_count": 47,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison",
@@ -8821,7 +8821,7 @@
       "guild_name": "로또명당",
       "guild_master": "순풍",
       "guild_level": 53,
-      "guild_member_count": 15,
+      "guild_member_count": 16,
       "max_guild_member_count": 44,
       "territory_flag_id": [],
       "territory_name": []
@@ -9223,7 +9223,7 @@
       "guild_name": "울타리",
       "guild_master": "울타리속병아리",
       "guild_level": 68,
-      "guild_member_count": 49,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -9367,7 +9367,7 @@
       "guild_name": "YY",
       "guild_master": "SWQ",
       "guild_level": 58,
-      "guild_member_count": 46,
+      "guild_member_count": 39,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -9403,7 +9403,7 @@
       "guild_name": "백",
       "guild_master": "우해햐",
       "guild_level": 53,
-      "guild_member_count": 40,
+      "guild_member_count": 39,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -9481,7 +9481,7 @@
       "guild_name": "추우추우",
       "guild_master": "오르카",
       "guild_level": 49,
-      "guild_member_count": 32,
+      "guild_member_count": 31,
       "max_guild_member_count": 43,
       "territory_flag_id": [
         "Garrison"
@@ -10247,7 +10247,7 @@
       "guild_name": "네오",
       "guild_master": "디디디디",
       "guild_level": 59,
-      "guild_member_count": 43,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -10264,8 +10264,8 @@
       "ranking_change": 0,
       "guild_name": "기상청",
       "guild_master": "주유",
-      "guild_level": 58,
-      "guild_member_count": 49,
+      "guild_level": 59,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -10711,7 +10711,7 @@
       "guild_name": "엄마가",
       "guild_master": "내가",
       "guild_level": 33,
-      "guild_member_count": 20,
+      "guild_member_count": 21,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -10863,7 +10863,7 @@
       "guild_name": "호랑",
       "guild_master": "반일",
       "guild_level": 66,
-      "guild_member_count": 49,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -10929,7 +10929,7 @@
       "guild_name": "llIlIlllll",
       "guild_master": "IIIIIIIIII",
       "guild_level": 62,
-      "guild_member_count": 50,
+      "guild_member_count": 47,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -11093,7 +11093,7 @@
       "guild_name": "가나",
       "guild_master": "나가",
       "guild_level": 55,
-      "guild_member_count": 8,
+      "guild_member_count": 4,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -11389,7 +11389,7 @@
       "guild_name": "일일",
       "guild_master": "일일일",
       "guild_level": 40,
-      "guild_member_count": 12,
+      "guild_member_count": 14,
       "max_guild_member_count": 43,
       "territory_flag_id": [
         "Garrison"
@@ -11581,7 +11581,7 @@
       "guild_name": "하늘고을",
       "guild_master": "바람결",
       "guild_level": 61,
-      "guild_member_count": 46,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -11597,7 +11597,7 @@
       "ranking": 3,
       "ranking_change": 0,
       "guild_name": "5세대",
-      "guild_master": "이방원희",
+      "guild_master": "AAATTX",
       "guild_level": 60,
       "guild_member_count": 45,
       "max_guild_member_count": 45,
@@ -11703,7 +11703,7 @@
       "guild_name": "축구",
       "guild_master": "배구",
       "guild_level": 51,
-      "guild_member_count": 43,
+      "guild_member_count": 45,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison"
@@ -11753,7 +11753,7 @@
       "guild_name": "뚝섬",
       "guild_master": "타호",
       "guild_level": 44,
-      "guild_member_count": 41,
+      "guild_member_count": 40,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison",
@@ -11819,7 +11819,7 @@
       "guild_name": "다모아다모여",
       "guild_master": "샤크",
       "guild_level": 42,
-      "guild_member_count": 41,
+      "guild_member_count": 44,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -12014,7 +12014,7 @@
       "ranking_change": 0,
       "guild_name": "또또디",
       "guild_master": "또리",
-      "guild_level": 33,
+      "guild_level": 34,
       "guild_member_count": 3,
       "max_guild_member_count": 40,
       "territory_flag_id": [
@@ -12218,7 +12218,7 @@
       "ranking_change": 0,
       "guild_name": "uuu",
       "guild_master": "또르르",
-      "guild_level": 25,
+      "guild_level": 26,
       "guild_member_count": 24,
       "max_guild_member_count": 37,
       "territory_flag_id": [],
@@ -12322,7 +12322,7 @@
       "ranking_change": 0,
       "guild_name": "홀리데이",
       "guild_master": "아니그게아니라",
-      "guild_level": 70,
+      "guild_level": 71,
       "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
@@ -12431,7 +12431,7 @@
       "guild_name": "포근",
       "guild_master": "킹받게하네",
       "guild_level": 61,
-      "guild_member_count": 41,
+      "guild_member_count": 45,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -12974,7 +12974,7 @@
       "ranking_change": 0,
       "guild_name": "버터버터",
       "guild_master": "허니버터칩",
-      "guild_level": 27,
+      "guild_level": 28,
       "guild_member_count": 1,
       "max_guild_member_count": 36,
       "territory_flag_id": [],
@@ -13297,7 +13297,7 @@
       "guild_name": "차원의문",
       "guild_master": "다솨이비",
       "guild_level": 48,
-      "guild_member_count": 5,
+      "guild_member_count": 6,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -13867,7 +13867,7 @@
       "guild_name": "노리터",
       "guild_master": "망치망치",
       "guild_level": 69,
-      "guild_member_count": 46,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison",
@@ -14877,7 +14877,7 @@
       "guild_name": "신화창조",
       "guild_master": "입롤",
       "guild_level": 42,
-      "guild_member_count": 42,
+      "guild_member_count": 43,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison",
@@ -15091,7 +15091,7 @@
       "guild_name": "우리집최고",
       "guild_master": "기억의조",
       "guild_level": 33,
-      "guild_member_count": 34,
+      "guild_member_count": 38,
       "max_guild_member_count": 42,
       "territory_flag_id": [],
       "territory_name": []
@@ -16237,7 +16237,7 @@
       "guild_name": "심성",
       "guild_master": "UI",
       "guild_level": 59,
-      "guild_member_count": 8,
+      "guild_member_count": 9,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -16461,7 +16461,7 @@
       "guild_name": "영웅꼬",
       "guild_master": "킁킁",
       "guild_level": 48,
-      "guild_member_count": 1,
+      "guild_member_count": 2,
       "max_guild_member_count": 40,
       "territory_flag_id": [],
       "territory_name": []
@@ -16475,7 +16475,7 @@
       "guild_name": "파랑",
       "guild_master": "빨강",
       "guild_level": 47,
-      "guild_member_count": 6,
+      "guild_member_count": 8,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison"
@@ -16857,7 +16857,7 @@
       "guild_name": "어시스터",
       "guild_master": "씨야",
       "guild_level": 66,
-      "guild_member_count": 37,
+      "guild_member_count": 35,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -16949,7 +16949,7 @@
       "guild_name": "패",
       "guild_master": "뱀파이어",
       "guild_level": 60,
-      "guild_member_count": 33,
+      "guild_member_count": 31,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Fortress",
@@ -17001,7 +17001,7 @@
       "guild_name": "경비",
       "guild_master": "강치",
       "guild_level": 59,
-      "guild_member_count": 50,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -17749,7 +17749,7 @@
       "guild_name": "하청업체",
       "guild_master": "십자드라이버",
       "guild_level": 62,
-      "guild_member_count": 49,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -17767,7 +17767,7 @@
       "guild_name": "행복",
       "guild_master": "설화령",
       "guild_level": 61,
-      "guild_member_count": 43,
+      "guild_member_count": 44,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison"
@@ -17909,7 +17909,7 @@
       "guild_name": "굿모닝",
       "guild_master": "살으리랏다",
       "guild_level": 59,
-      "guild_member_count": 5,
+      "guild_member_count": 6,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -17955,7 +17955,7 @@
       "guild_name": "해로로",
       "guild_master": "화화",
       "guild_level": 58,
-      "guild_member_count": 45,
+      "guild_member_count": 8,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -18027,7 +18027,7 @@
       "ranking": 25,
       "ranking_change": 0,
       "guild_name": "야르",
-      "guild_master": "슨듀니",
+      "guild_master": "강민경",
       "guild_level": 52,
       "guild_member_count": 1,
       "max_guild_member_count": 45,
@@ -18302,7 +18302,7 @@
       "ranking_change": 0,
       "guild_name": "물류업체",
       "guild_master": "물류업체",
-      "guild_level": 42,
+      "guild_level": 43,
       "guild_member_count": 12,
       "max_guild_member_count": 50,
       "territory_flag_id": [
@@ -18409,7 +18409,7 @@
       "guild_name": "Galaxy",
       "guild_master": "김육검",
       "guild_level": 69,
-      "guild_member_count": 50,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -18537,7 +18537,7 @@
       "guild_name": "좋은친구들",
       "guild_master": "암흑",
       "guild_level": 60,
-      "guild_member_count": 47,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -18585,7 +18585,7 @@
       "guild_name": "화분",
       "guild_master": "기픈물",
       "guild_level": 58,
-      "guild_member_count": 43,
+      "guild_member_count": 47,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -19217,7 +19217,7 @@
       "guild_name": "홍",
       "guild_master": "작작",
       "guild_level": 71,
-      "guild_member_count": 46,
+      "guild_member_count": 45,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -19273,7 +19273,7 @@
       "guild_name": "사이버펑크",
       "guild_master": "산데비슷한",
       "guild_level": 69,
-      "guild_member_count": 49,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -19381,7 +19381,7 @@
       "guild_name": "태양",
       "guild_master": "영웅",
       "guild_level": 65,
-      "guild_member_count": 35,
+      "guild_member_count": 46,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -19395,7 +19395,7 @@
       "guild_name": "라이트",
       "guild_master": "붐붐",
       "guild_level": 64,
-      "guild_member_count": 30,
+      "guild_member_count": 27,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -19461,7 +19461,7 @@
       "guild_name": "늙크크",
       "guild_master": "크크",
       "guild_level": 63,
-      "guild_member_count": 50,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -19673,9 +19673,9 @@
       "ranking": 33,
       "ranking_change": 0,
       "guild_name": "천조국",
-      "guild_master": "천조국",
+      "guild_master": "Au",
       "guild_level": 59,
-      "guild_member_count": 5,
+      "guild_member_count": 6,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -19907,7 +19907,7 @@
       "ranking": 49,
       "ranking_change": 0,
       "guild_name": "사망토론",
-      "guild_master": "선택과집중",
+      "guild_master": "아아노",
       "guild_level": 52,
       "guild_member_count": 2,
       "max_guild_member_count": 49,
@@ -19971,7 +19971,7 @@
       "guild_name": "shadow",
       "guild_master": "달빛",
       "guild_level": 70,
-      "guild_member_count": 43,
+      "guild_member_count": 40,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -20039,7 +20039,7 @@
       "guild_name": "그림자",
       "guild_master": "어둠의빛",
       "guild_level": 66,
-      "guild_member_count": 34,
+      "guild_member_count": 37,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -20250,9 +20250,9 @@
       "ranking_change": 0,
       "guild_name": "배터리방전",
       "guild_master": "배터리",
-      "guild_level": 57,
+      "guild_level": 58,
       "guild_member_count": 48,
-      "max_guild_member_count": 48,
+      "max_guild_member_count": 49,
       "territory_flag_id": [
         "Garrison"
       ],
@@ -20333,7 +20333,7 @@
       "guild_name": "mlio",
       "guild_master": "요일관",
       "guild_level": 50,
-      "guild_member_count": 27,
+      "guild_member_count": 29,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -20417,7 +20417,7 @@
       "guild_name": "디저트",
       "guild_master": "키위케익",
       "guild_level": 46,
-      "guild_member_count": 40,
+      "guild_member_count": 42,
       "max_guild_member_count": 45,
       "territory_flag_id": [
         "Garrison",
@@ -20968,11 +20968,11 @@
       "world_id": "LIVE_W11_R3",
       "ranking": 17,
       "ranking_change": 0,
-      "guild_name": "천조국",
-      "guild_master": "트럼프",
+      "guild_name": "수호자",
+      "guild_master": "수호자",
       "guild_level": 51,
-      "guild_member_count": 27,
-      "max_guild_member_count": 45,
+      "guild_member_count": 25,
+      "max_guild_member_count": 46,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -20982,11 +20982,11 @@
       "world_id": "LIVE_W11_R3",
       "ranking": 18,
       "ranking_change": 0,
-      "guild_name": "수호자",
-      "guild_master": "수호자",
+      "guild_name": "천조국",
+      "guild_master": "트럼프",
       "guild_level": 51,
-      "guild_member_count": 25,
-      "max_guild_member_count": 46,
+      "guild_member_count": 27,
+      "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -21045,7 +21045,7 @@
       "guild_name": "아쉬리에",
       "guild_master": "아쉬리에천변",
       "guild_level": 46,
-      "guild_member_count": 29,
+      "guild_member_count": 31,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -21084,20 +21084,6 @@
       "world_id": "LIVE_W11_R3",
       "ranking": 25,
       "ranking_change": 0,
-      "guild_name": "꼬꼬한삐약이",
-      "guild_master": "꼴통영",
-      "guild_level": 43,
-      "guild_member_count": 28,
-      "max_guild_member_count": 50,
-      "territory_flag_id": [],
-      "territory_name": []
-    },
-    {
-      "world": "11-3",
-      "world_group_id": "LIVE_W11",
-      "world_id": "LIVE_W11_R3",
-      "ranking": 26,
-      "ranking_change": 0,
       "guild_name": "에스파다",
       "guild_master": "아이젠소스케",
       "guild_level": 43,
@@ -21109,6 +21095,20 @@
       "territory_name": [
         "GARRISON05_RONDO"
       ]
+    },
+    {
+      "world": "11-3",
+      "world_group_id": "LIVE_W11",
+      "world_id": "LIVE_W11_R3",
+      "ranking": 26,
+      "ranking_change": 0,
+      "guild_name": "꼬꼬한삐약이",
+      "guild_master": "꼴통영",
+      "guild_level": 43,
+      "guild_member_count": 28,
+      "max_guild_member_count": 50,
+      "territory_flag_id": [],
+      "territory_name": []
     },
     {
       "world": "11-3",
@@ -22051,7 +22051,7 @@
       "ranking": 37,
       "ranking_change": 0,
       "guild_name": "이이이이이",
-      "guild_master": "아아아아아",
+      "guild_master": "오오오오오",
       "guild_level": 55,
       "guild_member_count": 34,
       "max_guild_member_count": 36,
@@ -22273,7 +22273,7 @@
       "guild_name": "신라면",
       "guild_master": "거비몬",
       "guild_level": 69,
-      "guild_member_count": 32,
+      "guild_member_count": 33,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Castle",
@@ -22415,7 +22415,7 @@
       "guild_name": "포탄",
       "guild_master": "포탄원",
       "guild_level": 62,
-      "guild_member_count": 49,
+      "guild_member_count": 48,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -22433,7 +22433,7 @@
       "guild_name": "감사할라나",
       "guild_master": "으르르",
       "guild_level": 61,
-      "guild_member_count": 21,
+      "guild_member_count": 22,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress"
@@ -22451,7 +22451,7 @@
       "guild_name": "수호",
       "guild_master": "HMM",
       "guild_level": 61,
-      "guild_member_count": 48,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison",
@@ -22669,7 +22669,7 @@
       "guild_name": "도끼",
       "guild_master": "돌쇠",
       "guild_level": 53,
-      "guild_member_count": 20,
+      "guild_member_count": 19,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -23023,7 +23023,7 @@
       "ranking": 50,
       "ranking_change": 0,
       "guild_name": "물감",
-      "guild_master": "분홍이",
+      "guild_master": "검정이",
       "guild_level": 35,
       "guild_member_count": 9,
       "max_guild_member_count": 43,
@@ -23051,9 +23051,9 @@
       "ranking": 2,
       "ranking_change": 0,
       "guild_name": "고인물",
-      "guild_master": "제가이렇게무서운사람",
+      "guild_master": "퉁퉁이",
       "guild_level": 66,
-      "guild_member_count": 31,
+      "guild_member_count": 32,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -23131,7 +23131,7 @@
       "guild_name": "하이방가",
       "guild_master": "울트라",
       "guild_level": 62,
-      "guild_member_count": 50,
+      "guild_member_count": 48,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -23149,7 +23149,7 @@
       "guild_name": "놀면뭐하니",
       "guild_master": "이누야샤",
       "guild_level": 61,
-      "guild_member_count": 18,
+      "guild_member_count": 24,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison",
@@ -23494,11 +23494,11 @@
       "world_id": "LIVE_W12_R1",
       "ranking": 29,
       "ranking_change": 0,
-      "guild_name": "해처리",
-      "guild_master": "ffjuhfa",
+      "guild_name": "토르",
+      "guild_master": "오딘토르할아버지",
       "guild_level": 43,
-      "guild_member_count": 1,
-      "max_guild_member_count": 45,
+      "guild_member_count": 26,
+      "max_guild_member_count": 42,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -23508,11 +23508,11 @@
       "world_id": "LIVE_W12_R1",
       "ranking": 30,
       "ranking_change": 0,
-      "guild_name": "토르",
-      "guild_master": "오딘토르할아버지",
+      "guild_name": "해처리",
+      "guild_master": "ffjuhfa",
       "guild_level": 43,
-      "guild_member_count": 26,
-      "max_guild_member_count": 42,
+      "guild_member_count": 1,
+      "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
     },
@@ -23901,7 +23901,7 @@
       "guild_name": "땡초",
       "guild_master": "땡초",
       "guild_level": 62,
-      "guild_member_count": 32,
+      "guild_member_count": 40,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Garrison"
@@ -24144,20 +24144,6 @@
       "world_id": "LIVE_W12_R2",
       "ranking": 22,
       "ranking_change": 0,
-      "guild_name": "YHHHY",
-      "guild_master": "YUYTFF",
-      "guild_level": 46,
-      "guild_member_count": 41,
-      "max_guild_member_count": 50,
-      "territory_flag_id": [],
-      "territory_name": []
-    },
-    {
-      "world": "12-2",
-      "world_group_id": "LIVE_W12",
-      "world_id": "LIVE_W12_R2",
-      "ranking": 23,
-      "ranking_change": 0,
       "guild_name": "당나귀",
       "guild_master": "당나귀",
       "guild_level": 46,
@@ -24169,6 +24155,20 @@
       "territory_name": [
         "GARRISON02_LINESAUF"
       ]
+    },
+    {
+      "world": "12-2",
+      "world_group_id": "LIVE_W12",
+      "world_id": "LIVE_W12_R2",
+      "ranking": 23,
+      "ranking_change": 0,
+      "guild_name": "YHHHY",
+      "guild_master": "YUYTFF",
+      "guild_level": 46,
+      "guild_member_count": 41,
+      "max_guild_member_count": 50,
+      "territory_flag_id": [],
+      "territory_name": []
     },
     {
       "world": "12-2",
@@ -24639,7 +24639,7 @@
       "guild_name": "쿠키",
       "guild_master": "짝꿍",
       "guild_level": 60,
-      "guild_member_count": 49,
+      "guild_member_count": 43,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -24723,7 +24723,7 @@
       "guild_name": "참이슬",
       "guild_master": "자스민차",
       "guild_level": 58,
-      "guild_member_count": 46,
+      "guild_member_count": 48,
       "max_guild_member_count": 49,
       "territory_flag_id": [
         "Garrison"
@@ -24797,7 +24797,7 @@
       "guild_name": "달빛천사",
       "guild_master": "메이블",
       "guild_level": 50,
-      "guild_member_count": 8,
+      "guild_member_count": 9,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -25329,7 +25329,7 @@
       "ranking": 1,
       "ranking_change": 0,
       "guild_name": "DOG",
-      "guild_master": "수꼬",
+      "guild_master": "녹색영약",
       "guild_level": 71,
       "guild_member_count": 50,
       "max_guild_member_count": 50,
@@ -25607,7 +25607,7 @@
       "guild_name": "모아미래도",
       "guild_master": "도라미",
       "guild_level": 57,
-      "guild_member_count": 49,
+      "guild_member_count": 50,
       "max_guild_member_count": 50,
       "territory_flag_id": [],
       "territory_name": []
@@ -25635,7 +25635,7 @@
       "guild_name": "멜",
       "guild_master": "아스트랄",
       "guild_level": 57,
-      "guild_member_count": 46,
+      "guild_member_count": 39,
       "max_guild_member_count": 46,
       "territory_flag_id": [],
       "territory_name": []
@@ -25681,7 +25681,7 @@
       "guild_name": "집중",
       "guild_master": "부캐첫번쨰",
       "guild_level": 54,
-      "guild_member_count": 5,
+      "guild_member_count": 6,
       "max_guild_member_count": 45,
       "territory_flag_id": [],
       "territory_name": []
@@ -25694,8 +25694,8 @@
       "ranking_change": 0,
       "guild_name": "빙그레",
       "guild_master": "GJM",
-      "guild_level": 53,
-      "guild_member_count": 49,
+      "guild_level": 54,
+      "guild_member_count": 48,
       "max_guild_member_count": 49,
       "territory_flag_id": [],
       "territory_name": []
@@ -25839,7 +25839,7 @@
       "guild_name": "SCV",
       "guild_master": "일꾼",
       "guild_level": 45,
-      "guild_member_count": 14,
+      "guild_member_count": 15,
       "max_guild_member_count": 35,
       "territory_flag_id": [],
       "territory_name": []
@@ -26089,7 +26089,7 @@
       "guild_name": "비비빅",
       "guild_master": "프라시아너무좋아",
       "guild_level": 69,
-      "guild_member_count": 44,
+      "guild_member_count": 46,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -26163,7 +26163,7 @@
       "guild_name": "갓챠맨",
       "guild_master": "가챠걸",
       "guild_level": 63,
-      "guild_member_count": 32,
+      "guild_member_count": 37,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
@@ -26251,7 +26251,7 @@
       "guild_name": "귀헐각",
       "guild_master": "웃음웃음",
       "guild_level": 60,
-      "guild_member_count": 48,
+      "guild_member_count": 49,
       "max_guild_member_count": 50,
       "territory_flag_id": [
         "Fortress",
